@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:05:53.279Z",
+  "updatedAt": "2026-12-13T05:05:14.491Z",
   "timeZone": "America/New_York",
   "days": [
     {
@@ -1041,6 +1041,14 @@
       "cacheCreationTokens": 10185340,
       "cacheReadTokens": 408438365,
       "totalTokens": 423682343
+    },
+    {
+      "date": "2026-12-12",
+      "inputTokens": 2428156,
+      "outputTokens": 350909,
+      "cacheCreationTokens": 500864,
+      "cacheReadTokens": 87905558,
+      "totalTokens": 91185487
     }
   ]
 }
