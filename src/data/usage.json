@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:05:40.958Z",
+  "updatedAt": "2026-12-18T05:05:37.166Z",
   "timeZone": "America/New_York",
   "days": [
     {
@@ -1028,19 +1028,19 @@
     },
     {
       "date": "2026-12-09",
-      "inputTokens": 276171,
-      "outputTokens": 139269,
+      "inputTokens": 248703,
+      "outputTokens": 138440,
       "cacheCreationTokens": 6746550,
-      "cacheReadTokens": 33473588,
-      "totalTokens": 40635578
+      "cacheReadTokens": 33292596,
+      "totalTokens": 40426289
     },
     {
       "date": "2026-12-10",
-      "inputTokens": 595887,
-      "outputTokens": 769292,
+      "inputTokens": 451075,
+      "outputTokens": 755152,
       "cacheCreationTokens": 7625122,
-      "cacheReadTokens": 283700619,
-      "totalTokens": 292690920
+      "cacheReadTokens": 282504587,
+      "totalTokens": 291335936
     },
     {
       "date": "2026-12-11",
@@ -1089,6 +1089,14 @@
       "cacheCreationTokens": 7018355,
       "cacheReadTokens": 438135161,
       "totalTokens": 453436688
+    },
+    {
+      "date": "2026-12-17",
+      "inputTokens": 302755,
+      "outputTokens": 527006,
+      "cacheCreationTokens": 2801470,
+      "cacheReadTokens": 57245087,
+      "totalTokens": 60876318
     }
   ]
 }
