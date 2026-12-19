@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:05:37.166Z",
+  "updatedAt": "2026-12-19T05:05:43.301Z",
   "timeZone": "America/New_York",
   "days": [
     {
@@ -1044,11 +1044,11 @@
     },
     {
       "date": "2026-12-11",
-      "inputTokens": 3423615,
-      "outputTokens": 1635023,
+      "inputTokens": 3385482,
+      "outputTokens": 1634065,
       "cacheCreationTokens": 10185340,
-      "cacheReadTokens": 408438365,
-      "totalTokens": 423682343
+      "cacheReadTokens": 408288477,
+      "totalTokens": 423493364
     },
     {
       "date": "2026-12-12",
@@ -1097,6 +1097,14 @@
       "cacheCreationTokens": 2801470,
       "cacheReadTokens": 57245087,
       "totalTokens": 60876318
+    },
+    {
+      "date": "2026-12-18",
+      "inputTokens": 2838916,
+      "outputTokens": 502340,
+      "cacheCreationTokens": 2933111,
+      "cacheReadTokens": 220881792,
+      "totalTokens": 227156159
     }
   ]
 }
