@@ -1,15 +1,7 @@
 {
-  "updatedAt": "2026-12-21T05:05:36.683Z",
+  "updatedAt": "2026-12-22T05:05:06.812Z",
   "timeZone": "America/New_York",
   "days": [
-    {
-      "date": "2026-07-08",
-      "inputTokens": 131547,
-      "outputTokens": 17528,
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 2588928,
-      "totalTokens": 2738003
-    },
     {
       "date": "2026-07-30",
       "inputTokens": 10988363,
@@ -572,11 +564,11 @@
     },
     {
       "date": "2026-10-11",
-      "inputTokens": 496670,
-      "outputTokens": 99955,
+      "inputTokens": 243866,
+      "outputTokens": 81222,
       "cacheCreationTokens": 196847,
-      "cacheReadTokens": 16076421,
-      "totalTokens": 16869893
+      "cacheReadTokens": 6118917,
+      "totalTokens": 6640852
     },
     {
       "date": "2026-10-12",
@@ -1052,19 +1044,19 @@
     },
     {
       "date": "2026-12-12",
-      "inputTokens": 2428156,
-      "outputTokens": 350909,
+      "inputTokens": 1984949,
+      "outputTokens": 319164,
       "cacheCreationTokens": 500864,
-      "cacheReadTokens": 87905558,
-      "totalTokens": 91185487
+      "cacheReadTokens": 66476566,
+      "totalTokens": 69281543
     },
     {
       "date": "2026-12-13",
-      "inputTokens": 1354288,
-      "outputTokens": 231569,
+      "inputTokens": 1338741,
+      "outputTokens": 229953,
       "cacheCreationTokens": 657661,
-      "cacheReadTokens": 62222043,
-      "totalTokens": 64465561
+      "cacheReadTokens": 61941723,
+      "totalTokens": 64168078
     },
     {
       "date": "2026-12-14",
@@ -1124,11 +1116,11 @@
     },
     {
       "date": "2026-12-21",
-      "inputTokens": 11480,
-      "outputTokens": 3055,
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 1475003,
-      "totalTokens": 1489538
+      "inputTokens": 6970268,
+      "outputTokens": 2161432,
+      "cacheCreationTokens": 3272558,
+      "cacheReadTokens": 501496449,
+      "totalTokens": 513900707
     }
   ]
 }
