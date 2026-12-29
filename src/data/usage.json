@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:58:12.947Z",
+  "updatedAt": "2026-12-29T17:05:17.887Z",
   "timeZone": "America/New_York",
   "days": [
     {
@@ -908,19 +908,19 @@
     },
     {
       "date": "2026-11-26",
-      "inputTokens": 629386,
-      "outputTokens": 460115,
-      "cacheCreationTokens": 1432641,
-      "cacheReadTokens": 23085147,
-      "totalTokens": 25607289
+      "inputTokens": 629352,
+      "outputTokens": 450499,
+      "cacheCreationTokens": 1286004,
+      "cacheReadTokens": 22242704,
+      "totalTokens": 24608559
     },
     {
       "date": "2026-11-27",
-      "inputTokens": 636103,
-      "outputTokens": 418251,
-      "cacheCreationTokens": 1751293,
-      "cacheReadTokens": 54462796,
-      "totalTokens": 57268443
+      "inputTokens": 636081,
+      "outputTokens": 413535,
+      "cacheCreationTokens": 1672946,
+      "cacheReadTokens": 53896122,
+      "totalTokens": 56618684
     },
     {
       "date": "2026-11-28",
@@ -1084,19 +1084,19 @@
     },
     {
       "date": "2026-12-18",
-      "inputTokens": 2833032,
-      "outputTokens": 501499,
+      "inputTokens": 2813679,
+      "outputTokens": 501487,
       "cacheCreationTokens": 2933111,
-      "cacheReadTokens": 220837542,
-      "totalTokens": 227105184
+      "cacheReadTokens": 220831270,
+      "totalTokens": 227079547
     },
     {
       "date": "2026-12-19",
-      "inputTokens": 2099826,
-      "outputTokens": 1157390,
+      "inputTokens": 2060094,
+      "outputTokens": 1153432,
       "cacheCreationTokens": 5538912,
-      "cacheReadTokens": 358670663,
-      "totalTokens": 367466791
+      "cacheReadTokens": 357802593,
+      "totalTokens": 366555031
     },
     {
       "date": "2026-12-20",
@@ -1108,11 +1108,11 @@
     },
     {
       "date": "2026-12-21",
-      "inputTokens": 6970268,
-      "outputTokens": 2161432,
+      "inputTokens": 6957858,
+      "outputTokens": 2160108,
       "cacheCreationTokens": 3272558,
-      "cacheReadTokens": 501496449,
-      "totalTokens": 513900707
+      "cacheReadTokens": 501423405,
+      "totalTokens": 513813929
     },
     {
       "date": "2026-12-22",
@@ -1153,6 +1153,14 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 16733246,
       "totalTokens": 17279102
+    },
+    {
+      "date": "2026-12-28",
+      "inputTokens": 166170,
+      "outputTokens": 9764,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3818562,
+      "totalTokens": 3994496
     }
   ]
 }
